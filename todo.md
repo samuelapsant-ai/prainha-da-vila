@@ -1,0 +1,41 @@
+# Ajustes pendentes — Arena Casaverdense
+
+- [x] Não utilizar imagens geradas por IA no site demonstrativo.
+- [x] Criar todos os blocos visuais de imagem como áreas neutras com o rótulo “Adicionar foto opcional”.
+- [x] Garantir que a composição continue atraente apenas com tipografia, cor, textura CSS e layout.
+- [x] Implementar o simulador de reserva com mensagem pré-preenchida para o WhatsApp da Arena.
+- [x] Validar o site em desktop e celular antes da entrega.
+- [x] Refinar tipografia, ritmo de espaçamento e alinhamentos para uma apresentação comercial consistente.
+- [x] Remover qualquer ornamento que não contribua para conversão, navegação ou identidade da Arena.
+- [x] Verificar visualmente a composição final em desktop e em celular.
+- [x] Adicionar a agenda de aulas de futevôlei e de vôlei recebida da Arena.
+- [x] Permitir que o cliente escolha aula, day use, dia e horário compatível com a atividade.
+- [x] Ajustar a mensagem do WhatsApp para informar a atividade, a data e o horário selecionados.
+- [x] Validar os novos fluxos de agendamento em desktop e celular.
+- [x] Identificar um novo estabelecimento da Zona Norte com potencial para uma proposta de site simples na faixa de R$ 450.
+- [x] Pesquisar a H Company, em Casa Verde, e validar serviços, contatos, preços e presença digital.
+- [x] Criar uma demonstração profissional da H Company com o fluxo de conversão mais adequado ao negócio.
+- [x] Validar e entregar a demonstração da H Company para apresentação comercial.
+- [x] Consolidar as proibições, critérios de copy e regras de design editorial da nova diretriz.
+- [x] Aplicar o checklist de qualidade visual e responsividade nas próximas demonstrações.
+- [x] Reavaliar e reformular a demonstração da H Company contra o novo padrão de design editorial.
+- [x] Validar a nova versão da H Company em desktop e mobile antes da apresentação.
+- [x] Pesquisar pet shops em São Paulo com WhatsApp público e presença digital incompleta.
+- [x] Validar os melhores pet shops e preparar mensagens de abordagem específicas.
+- [x] Pesquisar novos pet shops em outras regiões de São Paulo com WhatsApp público.
+- [x] Verificar serviços, contato e ausência de domínio próprio dos novos candidatos.
+- [x] Pesquisar 20 estabelecimentos da Zona Norte com potencial para criação de sites.
+- [x] Validar contatos públicos e organizar uma lista compartilhável de leads.
+- [x] Criar mensagens de abordagem curtas e personalizadas para os 20 leads.
+- [x] Gerar links de WhatsApp com cada mensagem pronta para envio.
+- [x] Pesquisar novos estabelecimentos da Zona Norte com necessidade comprovável de site próprio.
+- [x] Eliminar candidatos com domínio funcional, aplicativo de reserva completo ou presença digital já adequada.
+- [x] Verificar nomes de responsáveis divulgados publicamente pelos leads prioritários.
+- [x] Consolidar somente canais profissionais públicos de abordagem.
+- [x] Pesquisar 10 novos leads da Zona Norte sem site próprio funcional.
+- [x] Validar a necessidade urgente de cardápio, agenda, catálogo ou orçamento próprio antes da entrega.
+- [x] Pesquisar estabelecimentos em até 1 km da Rua Correia Dias, no Paraíso.
+- [x] Selecionar somente oportunidades locais com necessidade clara de site próprio e presença digital insuficiente.
+- [ ] Pesquisar dados, fotos públicas apropriadas e avaliações verificadas do estabelecimento indicado.
+- [ ] Definir uma direção editorial de agência e construir a demonstração responsiva com página Quem Somos.
+- [ ] Validar a demonstração em desktop e celular antes de apresentá-la.

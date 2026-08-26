@@ -1,0 +1,34 @@
+{
+  "build_command": "pnpm run build",
+  "capabilities": [],
+  "dev_command": "pnpm run dev",
+  "env_vars": {},
+  "experiments": null,
+  "git_remote": {
+    "repo_url": "https://7f0548f6b28a1758d9bf7be630d36cb4.artifacts.cloudflare.net/git/prod/gkdfyeUm6qpmge3usdUReN.git",
+    "expiration": "2026-08-26T12:33:12.923Z",
+    "token": "art_v2_x_f7971c8c87a0329b97cc3ecf545bc20e7942a71d?expires=1787747592",
+    "backend": "GIT_BACKEND_ARTIFACTS"
+  },
+  "name": "arena-casaverdense-demo",
+  "path": "/home/ubuntu/arena-casaverdense-demo",
+  "port": 3000,
+  "secrets": {
+    "BUILT_IN_FORGE_API_KEY": "jHYGx8rEhFHKZVBcdivmDW",
+    "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",
+    "JWT_SECRET": "iyDf8c6quxWonRiYfvcRaw",
+    "OAUTH_SERVER_URL": "https://api.manus.im",
+    "OWNER_NAME": "Samuel Santiago",
+    "OWNER_OPEN_ID": "7BrKSieBPtCLnsm86kkoVs",
+    "VITE_ANALYTICS_ENDPOINT": "https://manus-analytics.com",
+    "VITE_ANALYTICS_WEBSITE_ID": "5fecb71d-cd5f-43fd-9619-88ea571a7620",
+    "VITE_APP_ID": "gkdfyeUm6qpmge3usdUReN",
+    "VITE_APP_LOGO": "https://files.manuscdn.com/user_upload_by_module/web_dev_logo/310419663032487067/zMggOOANOkHSZMQA.png",
+    "VITE_APP_TITLE": "Arena Casaverdense — Sua praia na Casa Verde",
+    "VITE_FRONTEND_FORGE_API_KEY": "XU347RV56GyBsn5me6YgxW",
+    "VITE_FRONTEND_FORGE_API_URL": "https://forge.manus.ai",
+    "VITE_OAUTH_PORTAL_URL": "https://manus.im"
+  },
+  "template_id": "web-static",
+  "test_command": "pnpm test"
+}
