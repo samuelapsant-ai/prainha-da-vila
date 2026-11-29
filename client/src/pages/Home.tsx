@@ -137,7 +137,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="gallery-section" aria-label="Prainha em imagens">
+        <section className="gallery-section" id="estrutura" aria-label="Prainha em imagens">
           <div className="gallery-layout page-width">
             <div className="gallery-event"><img src={assets.structureOne} alt="Salão da Prainha da Vila com mesas e espaço para apresentações" /><span>ESTRUTURA</span></div>
             <div className="gallery-event gallery-third"><img src={assets.structureThree} alt="Área interna da Prainha da Vila com mesas e espaço de circulação" /><span>ESTRUTURA</span></div>
@@ -146,7 +146,7 @@ export default function Home() {
           <p className="gallery-disclaimer page-width">Fotografias oficiais enviadas pela Prainha da Vila.</p>
         </section>
 
-        <section className="structure-section" id="estrutura">
+        <section className="structure-section" id="experiencia">
           <div className="page-width structure-layout">
             <div className="structure-heading"><p className="section-kicker">A EXPERIÊNCIA</p><h2>Chegue para<br /><em>ficar à vontade.</em></h2></div>
             <div className="structure-list">
