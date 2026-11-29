@@ -15,6 +15,9 @@ const assets = {
   logo: "/assets/logo_prainha.jpg",
   hero: "/assets/prainha-hero-user.png",
   room: "/assets/ambiente_prainha.jpg",
+  structureOne: "/assets/estrutura-prainha-01.jpeg",
+  structureTwo: "/assets/estrutura-prainha-02.jpeg",
+  structureThree: "/assets/estrutura-prainha-03.jpeg",
 };
 
 const reservationOptions = ["RESERVA COMUM", "RESERVA DE ANIVERSÁRIO"];
@@ -136,11 +139,11 @@ export default function Home() {
 
         <section className="gallery-section" aria-label="Prainha em imagens">
           <div className="gallery-layout page-width">
-            <div className="gallery-event gallery-placeholder" aria-label="Espaço reservado para uma fotografia oficial"><p>FOTO OFICIAL<br />A RECEBER</p><span>ESTRUTURA</span></div>
-            <div className="gallery-note"><SunMark /><h3>Casa cheia<br />começa com<br />informação clara.</h3><p>Fotos oficiais, agenda e reservas no mesmo lugar.</p></div>
-            <div className="gallery-room gallery-placeholder" aria-label="Espaço reservado para uma fotografia oficial"><p>FOTO OFICIAL<br />A RECEBER</p><span>VILA MARIA</span></div>
+            <div className="gallery-event"><img src={assets.structureOne} alt="Salão da Prainha da Vila com mesas e espaço para apresentações" /><span>ESTRUTURA</span></div>
+            <div className="gallery-event gallery-third"><img src={assets.structureThree} alt="Área interna da Prainha da Vila com mesas e espaço de circulação" /><span>ESTRUTURA</span></div>
+            <div className="gallery-room"><img src={assets.structureTwo} alt="Salão da Prainha da Vila com mesas organizadas" /><span>VILA MARIA</span></div>
           </div>
-          <p className="gallery-disclaimer page-width">Espaço reservado para as fotografias oficiais que serão enviadas. Nenhuma foto genérica foi adicionada.</p>
+          <p className="gallery-disclaimer page-width">Fotografias oficiais enviadas pela Prainha da Vila.</p>
         </section>
 
         <section className="structure-section" id="estrutura">
