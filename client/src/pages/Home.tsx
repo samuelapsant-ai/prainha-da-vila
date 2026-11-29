@@ -132,7 +132,7 @@ export default function Home() {
 
         <section className="samba-section" id="samba-e-nossa-praia" aria-labelledby="samba-heading">
           <div className="page-width samba-layout">
-            <div><p className="section-kicker">SAMBA É NOSSA PRAIA</p><h2 id="samba-heading">Samba é nossa praia.</h2><p>O perfil oficial se apresenta com o convite “Vem tirar onda com a gente!”. O grupo se apresenta todos os sábados na Prainha da Vila Bar.</p><a className="button button--tomato samba-instagram" href={SAMBA_INSTAGRAM} target="_blank" rel="noreferrer"><Instagram size={17} /> Acessar Instagram oficial <ArrowUpRight size={16} /></a></div>
+            <div><p className="section-kicker">SAMBA É NOSSA PRAIA</p><h2 id="samba-heading">Vem tirar onda com a gente!</h2><p>O grupo se apresenta todos os sábados na Prainha da Vila Bar.</p><a className="button button--tomato samba-instagram" href={SAMBA_INSTAGRAM} target="_blank" rel="noreferrer"><Instagram size={17} /> Acessar Instagram oficial <ArrowUpRight size={16} /></a></div>
             <div className="samba-card samba-media"><iframe title="Publicação oficial do grupo Samba É Nossa Praia no Instagram" src="https://www.instagram.com/p/DgRMmA1R4TD/embed" loading="lazy" allowFullScreen /></div>
           </div>
         </section>
