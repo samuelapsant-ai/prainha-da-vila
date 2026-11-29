@@ -3,7 +3,7 @@
  * Princípios: programação antes de promessa, fotografia real, ritmo editorial e reservas sem atrito.
  */
 import { FormEvent, useMemo, useState } from "react";
-import { ArrowRight, ArrowUpRight, CalendarDays, ChevronDown, Clock3, MapPin, Menu, MessageCircle, Star, Ticket, Users, X } from "lucide-react";
+import { ArrowRight, ArrowUpRight, CalendarDays, ChevronDown, Clock3, Instagram, MapPin, Menu, MessageCircle, Star, Ticket, Users, X } from "lucide-react";
 
 const WHATSAPP = "551129545060";
 const GOOGLE_REVIEWS = "https://share.google/Rg4Ljbdju3NVdz1LW";
@@ -13,12 +13,12 @@ const MAP = "https://www.google.com/maps/search/?api=1&query=Prainha+da+Vila+Bar
 
 const assets = {
   logo: "/assets/logo_prainha.jpg",
+  hero: "/assets/prainha-hero-user.png",
   room: "/assets/ambiente_prainha.jpg",
-  poster: "/assets/evento_prainha.jpg",
-  facade: "/assets/fachada_prainha.jpg",
 };
 
-const reservationOptions = ["Reserva de mesa", "Aniversário", "Informações sobre evento"];
+const reservationOptions = ["RESERVA COMUM", "RESERVA DE ANIVERSÁRIO"];
+const SAMBA_INSTAGRAM = "https://www.instagram.com/sambaenossapraia/";
 
 function Header({ menuOpen, onClose, onToggle }: { menuOpen: boolean; onClose: () => void; onToggle: () => void }) {
   return (
@@ -29,9 +29,12 @@ function Header({ menuOpen, onClose, onToggle }: { menuOpen: boolean; onClose: (
       </a>
       <nav className={menuOpen ? "site-nav site-nav--open" : "site-nav"} aria-label="Navegação principal">
         <a href="#a-casa" onClick={onClose}>A casa</a>
-        <a href="#programacao" onClick={onClose}>Programação</a>
+        <a href="#programacao" onClick={onClose}>Programação fixa</a>
+        <a href="#samba-e-nossa-praia" onClick={onClose}>SAMBA É NOSSA PRAIA</a>
+        <a href="#ingressos" onClick={onClose}>Ingressos</a>
         <a href="#estrutura" onClick={onClose}>Estrutura</a>
         <a href="/quem-somos" onClick={onClose}>Quem somos</a>
+        <a className="header-social" href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Instagram oficial da Prainha da Vila"><Instagram size={15} /> Instagram</a>
         <a className="header-cta" href="#reservas" onClick={onClose}>Reservar <ArrowUpRight size={15} /></a>
       </nav>
       <button type="button" className="menu-toggle" onClick={onToggle} aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}>
@@ -48,11 +51,11 @@ function SunMark() {
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [submitted, setSubmitted] = useState(false);
-  const [reservation, setReservation] = useState({ type: reservationOptions[0], date: "", people: "2 pessoas", name: "" });
+  const [reservation, setReservation] = useState({ type: reservationOptions[0], date: "", name: "" });
 
   const message = useMemo(() => {
     const date = reservation.date ? new Date(`${reservation.date}T12:00:00`).toLocaleDateString("pt-BR") : "a confirmar";
-    return `Olá, Prainha da Vila! Gostaria de solicitar uma reserva.\n\nMotivo: ${reservation.type}\nData: ${date}\nQuantidade: ${reservation.people}\nNome: ${reservation.name || "não informado"}\n\nAguardo a confirmação. Obrigado!`;
+    return `Olá, Prainha da Vila! Gostaria de solicitar uma reserva.\n\nOpção: ${reservation.type}\nData: ${date}\nNome: ${reservation.name || "não informado"}\n\nAguardo a confirmação. Obrigado!`;
   }, [reservation]);
 
   const reserve = (event: FormEvent<HTMLFormElement>) => {
@@ -70,7 +73,7 @@ export default function Home() {
           <div className="hero-grid page-width">
             <div className="hero-copy">
               <p className="location-label"><span /> RUA DIAMANTINA, 331 · VILA MARIA</p>
-              <h1>O encontro<br />tem <em>endereço.</em></h1>
+              <h1>O SAMBA<br /><em>TEM ENDEREÇO</em></h1>
               <p className="hero-intro">Samba, pagode, aniversários e aquele lugar de sempre para juntar a turma na Vila Maria.</p>
               <div className="hero-actions">
                 <a href="#reservas" className="button button--tomato">Fazer uma reserva <ArrowRight size={18} /></a>
@@ -78,7 +81,7 @@ export default function Home() {
               </div>
             </div>
             <div className="hero-photo">
-              <img src={assets.room} alt="Área interna da Prainha da Vila" />
+              <img src={assets.hero} alt="Salão da Prainha da Vila, fotografado no espaço da casa" />
               <div className="photo-caption"><b>Vila Maria, SP</b><span>Bar · eventos · encontros</span></div>
               <span className="photo-stamp">PV<br />331</span>
             </div>
@@ -107,23 +110,37 @@ export default function Home() {
 
         <section className="program-section" id="programacao">
           <div className="page-width">
-            <div className="section-topline"><p className="section-kicker">PROGRAMAÇÃO</p><a href={INSTAGRAM} target="_blank" rel="noreferrer">Acompanhar no Instagram <ArrowUpRight size={16} /></a></div>
-            <div className="program-heading"><h2>A programação muda.<br /><em>O endereço é o mesmo.</em></h2><p>As atrações e condições são atualizadas nos canais oficiais. Consulte o evento desejado antes de reservar.</p></div>
+            <div className="section-topline"><p className="section-kicker">PROGRAMAÇÃO FIXA</p><a href={INSTAGRAM} target="_blank" rel="noreferrer">Acompanhar no Instagram <ArrowUpRight size={16} /></a></div>
+            <div className="program-heading"><h2>Fim de semana<br /><em>na Prainha.</em></h2><p>Confira a programação fixa da casa e consulte os canais oficiais para detalhes de cada data.</p></div>
             <div className="program-lines">
-              <article><span>01</span><div><b>Pagode e samba</b><p>Programações divulgadas pela casa e pelos produtores.</p></div><a href={INSTAGRAM} target="_blank" rel="noreferrer">Ver no Instagram <ArrowUpRight size={17} /></a></article>
-              <article><span>02</span><div><b>Eventos especiais</b><p>Ingressos antecipados e páginas de evento pelo Sympla.</p></div><a href={SYMPLA} target="_blank" rel="noreferrer">Abrir Sympla <ArrowUpRight size={17} /></a></article>
-              <article><span>03</span><div><b>Seu aniversário</b><p>Fale com a equipe para tirar dúvidas e combinar a reserva.</p></div><a href="#reservas">Consultar reserva <ArrowRight size={17} /></a></article>
+              <article><span>01</span><div><b>Sábados</b><p>Feijoada.</p></div></article>
+              <article><span>02</span><div><b>Domingos</b><p>Macarronada.</p></div></article>
+              <article><span>03</span><div><b>Área Kids</b><p>Disponível nos dias de funcionamento.</p></div></article>
             </div>
+          </div>
+        </section>
+
+        <section className="tickets-section" id="ingressos" aria-labelledby="tickets-heading">
+          <div className="page-width ticket-layout">
+            <div><p className="section-kicker section-kicker--light">INGRESSOS</p><h2 id="tickets-heading">ADQUIRA SEU INGRESSO</h2><p>Consulte os eventos e os ingressos disponíveis no Sympla oficial da Prainha da Vila.</p></div>
+            <a className="button button--yellow" href={SYMPLA} target="_blank" rel="noreferrer">Ver ingressos no Sympla <ArrowUpRight size={18} /></a>
+          </div>
+        </section>
+
+        <section className="samba-section" id="samba-e-nossa-praia" aria-labelledby="samba-heading">
+          <div className="page-width samba-layout">
+            <div><p className="section-kicker">SAMBA É NOSSA PRAIA</p><h2 id="samba-heading">Samba é nossa praia.</h2><p>O perfil oficial se apresenta com o convite “Vem tirar onda com a gente!”. O grupo se apresenta todos os sábados na Prainha da Vila Bar.</p><a className="button button--tomato samba-instagram" href={SAMBA_INSTAGRAM} target="_blank" rel="noreferrer"><Instagram size={17} /> Acessar Instagram oficial <ArrowUpRight size={16} /></a></div>
+            <div className="samba-card samba-media"><iframe title="Publicação oficial do grupo Samba É Nossa Praia no Instagram" src="https://www.instagram.com/p/DgRMmA1R4TD/embed" loading="lazy" allowFullScreen /></div>
           </div>
         </section>
 
         <section className="gallery-section" aria-label="Prainha em imagens">
           <div className="gallery-layout page-width">
-            <div className="gallery-event"><img src={assets.poster} alt="Cartaz de evento divulgado pela Prainha da Vila" /><span>EVENTOS</span></div>
+            <div className="gallery-event gallery-placeholder" aria-label="Espaço reservado para uma fotografia oficial"><p>FOTO OFICIAL<br />A RECEBER</p><span>ESTRUTURA</span></div>
             <div className="gallery-note"><SunMark /><h3>Casa cheia<br />começa com<br />informação clara.</h3><p>Fotos oficiais, agenda e reservas no mesmo lugar.</p></div>
-            <div className="gallery-room"><img src={assets.facade} alt="Área externa da Prainha da Vila" /><span>VILA MARIA</span></div>
+            <div className="gallery-room gallery-placeholder" aria-label="Espaço reservado para uma fotografia oficial"><p>FOTO OFICIAL<br />A RECEBER</p><span>VILA MARIA</span></div>
           </div>
-          <p className="gallery-disclaimer page-width">Galeria de demonstração com imagens públicas de referência. A versão final deve receber o acervo oficial autorizado pela Prainha da Vila.</p>
+          <p className="gallery-disclaimer page-width">Espaço reservado para as fotografias oficiais que serão enviadas. Nenhuma foto genérica foi adicionada.</p>
         </section>
 
         <section className="structure-section" id="estrutura">
@@ -140,11 +157,11 @@ export default function Home() {
 
         <section className="reservation-section" id="reservas">
           <div className="page-width reservation-layout">
-            <div className="reservation-copy"><p className="section-kicker section-kicker--light">RESERVAS</p><h2>Você escolhe<br />a data. <em>A casa confirma.</em></h2><p>Preencha o básico e a conversa chega organizada para a equipe pelo WhatsApp. A disponibilidade final é sempre confirmada pela Prainha.</p><div className="reservation-steps"><span><b>01</b> Motivo</span><span><b>02</b> Data</span><span><b>03</b> Pessoas</span></div></div>
+            <div className="reservation-copy"><p className="section-kicker section-kicker--light">RESERVAS</p><h2>Você escolhe<br />a data. <em>A casa confirma.</em></h2><p>Preencha o básico e a conversa chega organizada para a equipe pelo WhatsApp. A disponibilidade final é sempre confirmada pela Prainha.</p><div className="reservation-steps"><span><b>01</b> Opção</span><span><b>02</b> Data</span><span><b>03</b> WhatsApp</span></div></div>
             <form className="reservation-form" onSubmit={reserve}>
               <div className="form-top"><span>RESERVA PRAINHA</span><img src={assets.logo} alt="" /></div>
               <label><span>O que você quer organizar?</span><div className="select-field"><select value={reservation.type} onChange={(event) => setReservation((current) => ({ ...current, type: event.target.value }))}>{reservationOptions.map((option) => <option key={option}>{option}</option>)}</select><ChevronDown size={17} /></div></label>
-              <div className="form-row"><label><span>Data desejada</span><input required type="date" value={reservation.date} onChange={(event) => setReservation((current) => ({ ...current, date: event.target.value }))} /></label><label><span>Quantas pessoas?</span><div className="select-field"><select value={reservation.people} onChange={(event) => setReservation((current) => ({ ...current, people: event.target.value }))}><option>2 pessoas</option><option>3 a 5 pessoas</option><option>6 a 10 pessoas</option><option>Mais de 10 pessoas</option></select><ChevronDown size={17} /></div></label></div>
+              <label><span>Data desejada</span><input required type="date" value={reservation.date} onChange={(event) => setReservation((current) => ({ ...current, date: event.target.value }))} /></label>
               <label><span>Seu nome</span><input type="text" placeholder="Como podemos te chamar?" value={reservation.name} onChange={(event) => setReservation((current) => ({ ...current, name: event.target.value }))} /></label>
               <button className="button button--black button--full" type="submit"><MessageCircle size={18} /> Continuar no WhatsApp</button>
               {submitted && <p className="form-note">Mensagem pronta. Conclua o envio no WhatsApp para a equipe confirmar.</p>}
