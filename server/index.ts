@@ -16,8 +16,7 @@ async function startServer() {
       ? path.resolve(__dirname, "public")
       : path.resolve(__dirname, "..", "dist", "public");
 
-  // Demonstração: os ativos públicos de referência ficam fora do bundle principal.
-  // A versão definitiva deve substituir esta pasta por fotografias oficiais autorizadas.
+  // Recursos estáticos adicionais são servidos separadamente do bundle principal.
   app.use(
     "/assets",
     express.static("/home/ubuntu/webdev-static-assets/prainha-da-vila"),
