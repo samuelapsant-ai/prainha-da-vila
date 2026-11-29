@@ -20,7 +20,7 @@ const assets = {
   structureThree: "/assets/estrutura-prainha-03.jpeg",
 };
 
-const reservationOptions = ["RESERVA COMUM", "RESERVA DE ANIVERSÁRIO"];
+const reservationOptions = ["RESERVA DE ANIVERSÁRIO", "RESERVA COMUM"];
 const SAMBA_INSTAGRAM = "https://www.instagram.com/sambaenossapraia/";
 
 function Header({ menuOpen, onClose, onToggle }: { menuOpen: boolean; onClose: () => void; onToggle: () => void }) {
@@ -114,7 +114,7 @@ export default function Home() {
         <section className="program-section" id="programacao">
           <div className="page-width">
             <div className="section-topline"><p className="section-kicker">PROGRAMAÇÃO FIXA</p><a href={INSTAGRAM} target="_blank" rel="noreferrer">Acompanhar no Instagram <ArrowUpRight size={16} /></a></div>
-            <div className="program-heading"><h2>Fim de semana<br /><em>na Prainha.</em></h2><p>Confira a programação fixa da casa e consulte os canais oficiais para detalhes de cada data.</p></div>
+            <div className="program-heading"><h2>Fim de semana<br /><em>no Prainha.</em></h2><p>Confira a programação fixa da casa e consulte os canais oficiais para detalhes de cada data.</p></div>
             <div className="program-lines">
               <article><span>01</span><div><b>Sábados</b><p>Feijoada.</p></div></article>
               <article><span>02</span><div><b>Domingos</b><p>Macarronada.</p></div></article>
