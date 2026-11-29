@@ -143,7 +143,7 @@ export default function Home() {
             <div className="gallery-event gallery-third"><img src={assets.structureThree} alt="Área interna da Prainha da Vila com mesas e espaço de circulação" /><span>ESTRUTURA</span></div>
             <div className="gallery-room"><img src={assets.structureTwo} alt="Salão da Prainha da Vila com mesas organizadas" /><span>VILA MARIA</span></div>
           </div>
-          <p className="gallery-disclaimer page-width">Fotografias oficiais enviadas pela Prainha da Vila.</p>
+          <p className="gallery-disclaimer page-width">As imagens são oficiais.</p>
         </section>
 
         <section className="structure-section" id="experiencia">
