@@ -10,6 +10,7 @@ const GOOGLE_REVIEWS = "https://share.google/Rg4Ljbdju3NVdz1LW";
 const SYMPLA = "https://www.sympla.com.br/produtor/prainhadavilabar";
 const INSTAGRAM = "https://www.instagram.com/prainhadavilabar/";
 const PRAINHA_INSTAGRAM_POST = "https://www.instagram.com/reel/DgVSRY9Bw80/";
+const PRAINHA_SECOND_INSTAGRAM_POST = "https://www.instagram.com/p/DgThsgugBqH/";
 const MAP = "https://www.google.com/maps/search/?api=1&query=Prainha+da+Vila+Bar+Rua+Diamantina+331+Vila+Maria+Sao+Paulo";
 
 const assets = {
@@ -120,18 +121,25 @@ export default function Home() {
         <section className="instagram-showcase" id="instagram-prainha" aria-labelledby="instagram-showcase-heading">
           <div className="page-width">
             <div className="instagram-showcase__header">
-              <div><p className="section-kicker"><Instagram size={15} /> INSTAGRAM OFICIAL DA PRAINHA</p><h2 id="instagram-showcase-heading">A Prainha <em>no Instagram.</em></h2></div>
-              <a className="button button--black instagram-showcase__follow" href={INSTAGRAM} target="_blank" rel="noreferrer"><Instagram size={18} /> Siga @prainhadavilabar <ArrowUpRight size={16} /></a>
+              <div><p className="section-kicker"><Instagram size={15} /> INSTAGRAM OFICIAL DO PRAINHA</p><h2 id="instagram-showcase-heading">O Prainha <em>no Instagram.</em></h2></div>
+              <a className="button button--black instagram-showcase__follow" href={INSTAGRAM} target="_blank" rel="noreferrer"><Instagram size={18} /> Venha nos conhecer no Instagram! <ArrowUpRight size={16} /></a>
             </div>
             <div className="instagram-showcase__grid" aria-label="Fotos oficiais da Prainha da Vila">
               <a className="instagram-showcase__photo" href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Ver o Instagram oficial da Prainha da Vila — salão da casa"><img src={assets.hero} alt="Salão da Prainha da Vila com mesas e iluminação" /><span>O salão da casa</span><Instagram size={18} /></a>
               <a className="instagram-showcase__photo" href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Ver o Instagram oficial da Prainha da Vila — ambiente da casa"><img src={assets.room} alt="Ambiente interno oficial da Prainha da Vila" /><span>Nosso ambiente</span><Instagram size={18} /></a>
               <a className="instagram-showcase__photo" href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Ver o Instagram oficial da Prainha da Vila — espaço para encontros"><img src={assets.structureThree} alt="Espaço da Prainha da Vila preparado para receber o público" /><span>Espaço de encontros</span><Instagram size={18} /></a>
             </div>
-            <div className="instagram-showcase__post">
-              <div className="instagram-showcase__post-copy"><p className="section-kicker"><Instagram size={15} /> PUBLICAÇÃO OFICIAL</p><h3>Um post da Prainha</h3></div>
-              <div className="instagram-showcase__embed"><iframe title="Reel publicado no Instagram oficial da Prainha da Vila" src={`${PRAINHA_INSTAGRAM_POST}embed/`} loading="lazy" allowFullScreen /></div>
-              <a className="text-action" href={PRAINHA_INSTAGRAM_POST} target="_blank" rel="noreferrer">Abrir publicação no Instagram <ArrowUpRight size={15} /></a>
+            <div className="instagram-showcase__posts">
+              <article className="instagram-showcase__post">
+                <div className="instagram-showcase__post-copy"><p className="section-kicker"><Instagram size={15} /> PUBLICAÇÃO OFICIAL</p><h3>Samba do Tatu · 05/12</h3></div>
+                <div className="instagram-showcase__embed"><iframe title="Reel do Samba do Tatu publicado no Instagram oficial do Prainha" src={`${PRAINHA_INSTAGRAM_POST}embed/`} loading="lazy" allowFullScreen /></div>
+                <a className="text-action" href={PRAINHA_INSTAGRAM_POST} target="_blank" rel="noreferrer">Abrir publicação no Instagram <ArrowUpRight size={15} /></a>
+              </article>
+              <article className="instagram-showcase__post">
+                <div className="instagram-showcase__post-copy"><p className="section-kicker"><Instagram size={15} /> PUBLICAÇÃO OFICIAL</p><h3>Domingo com Cleverson Luiz · 06/12</h3></div>
+                <div className="instagram-showcase__embed"><iframe title="Publicação do show de Cleverson Luiz no Instagram oficial do Prainha" src={`${PRAINHA_SECOND_INSTAGRAM_POST}embed/`} loading="lazy" allowFullScreen /></div>
+                <a className="text-action" href={PRAINHA_SECOND_INSTAGRAM_POST} target="_blank" rel="noreferrer">Abrir publicação no Instagram <ArrowUpRight size={15} /></a>
+              </article>
             </div>
           </div>
         </section>
