@@ -116,6 +116,20 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="instagram-showcase" id="instagram-prainha" aria-labelledby="instagram-showcase-heading">
+          <div className="page-width">
+            <div className="instagram-showcase__header">
+              <div><p className="section-kicker"><Instagram size={15} /> INSTAGRAM OFICIAL DA PRAINHA</p><h2 id="instagram-showcase-heading">A Prainha <em>no Instagram.</em></h2></div>
+              <a className="button button--black instagram-showcase__follow" href={INSTAGRAM} target="_blank" rel="noreferrer"><Instagram size={18} /> Siga @prainhadavilabar <ArrowUpRight size={16} /></a>
+            </div>
+            <div className="instagram-showcase__grid" aria-label="Fotos oficiais da Prainha da Vila">
+              <a className="instagram-showcase__photo" href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Ver o Instagram oficial da Prainha da Vila — salão da casa"><img src={assets.hero} alt="Salão da Prainha da Vila com mesas e iluminação" /><span>O salão da casa</span><Instagram size={18} /></a>
+              <a className="instagram-showcase__photo" href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Ver o Instagram oficial da Prainha da Vila — ambiente da casa"><img src={assets.room} alt="Ambiente interno oficial da Prainha da Vila" /><span>Nosso ambiente</span><Instagram size={18} /></a>
+              <a className="instagram-showcase__photo" href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Ver o Instagram oficial da Prainha da Vila — espaço para encontros"><img src={assets.structureThree} alt="Espaço da Prainha da Vila preparado para receber o público" /><span>Espaço de encontros</span><Instagram size={18} /></a>
+            </div>
+          </div>
+        </section>
+
         <section className="program-section" id="programacao">
           <div className="page-width">
             <div className="section-topline"><p className="section-kicker">PROGRAMAÇÃO FIXA</p><a href={INSTAGRAM} target="_blank" rel="noreferrer">Acompanhar no Instagram <ArrowUpRight size={16} /></a></div>
