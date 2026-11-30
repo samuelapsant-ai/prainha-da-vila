@@ -14,12 +14,17 @@ const PRAINHA_SECOND_INSTAGRAM_POST = "https://www.instagram.com/p/DgThsgugBqH/"
 const MAP = "https://www.google.com/maps/search/?api=1&query=Prainha+da+Vila+Bar+Rua+Diamantina+331+Vila+Maria+Sao+Paulo";
 
 const assets = {
-  logo: "/assets/logo_prainha.jpg",
-  hero: "/assets/prainha-hero-user.png",
-  room: "/assets/ambiente_prainha.jpg",
-  structureOne: "/assets/estrutura-prainha-01.jpeg",
-  structureTwo: "/assets/estrutura-prainha-02.jpeg",
-  structureThree: "/assets/estrutura-prainha-03.jpeg",
+  logo: "/assets/optimized/logo_prainha-200.webp",
+  hero: "/assets/optimized/prainha-hero-user-900.webp",
+  heroSrcSet: "/assets/optimized/prainha-hero-user-480.webp 480w, /assets/optimized/prainha-hero-user-900.webp 900w, /assets/optimized/prainha-hero-user-1200.webp 1200w",
+  room: "/assets/optimized/ambiente_prainha-900.webp",
+  roomSrcSet: "/assets/optimized/ambiente_prainha-480.webp 480w, /assets/optimized/ambiente_prainha-900.webp 900w",
+  structureOne: "/assets/optimized/estrutura-prainha-01-900.webp",
+  structureOneSrcSet: "/assets/optimized/estrutura-prainha-01-480.webp 480w, /assets/optimized/estrutura-prainha-01-900.webp 900w",
+  structureTwo: "/assets/optimized/estrutura-prainha-02-900.webp",
+  structureTwoSrcSet: "/assets/optimized/estrutura-prainha-02-480.webp 480w, /assets/optimized/estrutura-prainha-02-900.webp 900w",
+  structureThree: "/assets/optimized/estrutura-prainha-03-900.webp",
+  structureThreeSrcSet: "/assets/optimized/estrutura-prainha-03-480.webp 480w, /assets/optimized/estrutura-prainha-03-900.webp 900w",
 };
 
 const reservationOptions = ["RESERVA DE ANIVERSÁRIO", "RESERVA COMUM"];
@@ -91,7 +96,7 @@ export default function Home() {
               </a>
             </div>
             <div className="hero-photo">
-              <img src={assets.hero} alt="Salão da Prainha da Vila, fotografado no espaço da casa" />
+              <img src={assets.hero} srcSet={assets.heroSrcSet} sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 900px) calc(100vw - 64px), 560px" fetchPriority="high" decoding="async" alt="Salão da Prainha da Vila, fotografado no espaço da casa" />
               <div className="photo-caption"><b>Vila Maria, SP</b><span>Bar · eventos · encontros</span></div>
               <span className="photo-stamp">PV<br />331</span>
             </div>
@@ -125,9 +130,9 @@ export default function Home() {
               <a className="button button--black instagram-showcase__follow" href={INSTAGRAM} target="_blank" rel="noreferrer"><Instagram size={18} /> Venha nos conhecer no Instagram! <ArrowUpRight size={16} /></a>
             </div>
             <div className="instagram-showcase__grid" aria-label="Fotos oficiais da Prainha da Vila">
-              <a className="instagram-showcase__photo" href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Ver o Instagram oficial da Prainha da Vila — salão da casa"><img src={assets.hero} alt="Salão da Prainha da Vila com mesas e iluminação" /><span>O salão da casa</span><Instagram size={18} /></a>
-              <a className="instagram-showcase__photo" href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Ver o Instagram oficial da Prainha da Vila — ambiente da casa"><img src={assets.room} alt="Ambiente interno oficial da Prainha da Vila" /><span>Nosso ambiente</span><Instagram size={18} /></a>
-              <a className="instagram-showcase__photo" href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Ver o Instagram oficial da Prainha da Vila — espaço para encontros"><img src={assets.structureThree} alt="Espaço da Prainha da Vila preparado para receber o público" /><span>Espaço de encontros</span><Instagram size={18} /></a>
+              <a className="instagram-showcase__photo" href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Ver o Instagram oficial da Prainha da Vila — salão da casa"><img src={assets.hero} srcSet={assets.heroSrcSet} sizes="(max-width: 640px) 48vw, 32vw" loading="lazy" decoding="async" alt="Salão da Prainha da Vila com mesas e iluminação" /><span>O salão da casa</span><Instagram size={18} /></a>
+              <a className="instagram-showcase__photo" href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Ver o Instagram oficial da Prainha da Vila — ambiente da casa"><img src={assets.room} srcSet={assets.roomSrcSet} sizes="(max-width: 640px) 48vw, 32vw" loading="lazy" decoding="async" alt="Ambiente interno oficial da Prainha da Vila" /><span>Nosso ambiente</span><Instagram size={18} /></a>
+              <a className="instagram-showcase__photo" href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Ver o Instagram oficial da Prainha da Vila — espaço para encontros"><img src={assets.structureThree} srcSet={assets.structureThreeSrcSet} sizes="(max-width: 640px) calc(100vw - 32px), 32vw" loading="lazy" decoding="async" alt="Espaço da Prainha da Vila preparado para receber o público" /><span>Espaço de encontros</span><Instagram size={18} /></a>
             </div>
             <div className="instagram-showcase__posts">
               <article className="instagram-showcase__post">
@@ -172,9 +177,9 @@ export default function Home() {
 
         <section className="gallery-section" id="estrutura" aria-label="Prainha em imagens">
           <div className="gallery-layout page-width">
-            <div className="gallery-event"><img src={assets.structureOne} alt="Salão da Prainha da Vila com mesas e espaço para apresentações" /><span>ESTRUTURA</span></div>
-            <div className="gallery-event gallery-third"><img src={assets.structureThree} alt="Área interna da Prainha da Vila com mesas e espaço de circulação" /><span>ESTRUTURA</span></div>
-            <div className="gallery-room"><img src={assets.structureTwo} alt="Salão da Prainha da Vila com mesas organizadas" /><span>VILA MARIA</span></div>
+            <div className="gallery-event"><img src={assets.structureOne} srcSet={assets.structureOneSrcSet} sizes="(max-width: 640px) 100vw, 36vw" loading="lazy" decoding="async" alt="Salão da Prainha da Vila com mesas e espaço para apresentações" /><span>ESTRUTURA</span></div>
+            <div className="gallery-event gallery-third"><img src={assets.structureThree} srcSet={assets.structureThreeSrcSet} sizes="(max-width: 640px) 100vw, 28vw" loading="lazy" decoding="async" alt="Área interna da Prainha da Vila com mesas e espaço de circulação" /><span>ESTRUTURA</span></div>
+            <div className="gallery-room"><img src={assets.structureTwo} srcSet={assets.structureTwoSrcSet} sizes="(max-width: 640px) 100vw, 36vw" loading="lazy" decoding="async" alt="Salão da Prainha da Vila com mesas organizadas" /><span>VILA MARIA</span></div>
           </div>
           <p className="gallery-disclaimer page-width">As imagens são oficiais.</p>
         </section>
