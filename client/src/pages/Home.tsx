@@ -80,9 +80,13 @@ export default function Home() {
               <p className="hero-intro">O samba tem endereço. Samba, pagode, aniversários e aquele lugar de sempre para juntar a turma na Vila Maria.</p>
               <div className="hero-actions">
                 <a href="#reservas" className="button button--tomato">Fazer uma reserva <ArrowRight size={18} /></a>
-                <a href={INSTAGRAM} className="button button--black" target="_blank" rel="noreferrer"><Instagram size={17} /> Instagram oficial da Prainha</a>
                 <a href={SYMPLA} className="quiet-link" target="_blank" rel="noreferrer">Ver eventos no Sympla <ArrowUpRight size={16} /></a>
               </div>
+              <a href={INSTAGRAM} className="instagram-feature" target="_blank" rel="noreferrer" aria-label="Siga a Prainha da Vila no Instagram oficial">
+                <span className="instagram-feature__icon"><Instagram size={22} /></span>
+                <span className="instagram-feature__copy"><b>Siga a Prainha no Instagram</b><small>Novidades, eventos e a vida da casa</small></span>
+                <ArrowUpRight className="instagram-feature__arrow" size={18} />
+              </a>
             </div>
             <div className="hero-photo">
               <img src={assets.hero} alt="Salão da Prainha da Vila, fotografado no espaço da casa" />
