@@ -9,6 +9,7 @@ const WHATSAPP = "551129545060";
 const GOOGLE_REVIEWS = "https://share.google/Rg4Ljbdju3NVdz1LW";
 const SYMPLA = "https://www.sympla.com.br/produtor/prainhadavilabar";
 const INSTAGRAM = "https://www.instagram.com/prainhadavilabar/";
+const PRAINHA_INSTAGRAM_POST = "https://www.instagram.com/reel/DgVSRY9Bw80/";
 const MAP = "https://www.google.com/maps/search/?api=1&query=Prainha+da+Vila+Bar+Rua+Diamantina+331+Vila+Maria+Sao+Paulo";
 
 const assets = {
@@ -126,6 +127,11 @@ export default function Home() {
               <a className="instagram-showcase__photo" href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Ver o Instagram oficial da Prainha da Vila — salão da casa"><img src={assets.hero} alt="Salão da Prainha da Vila com mesas e iluminação" /><span>O salão da casa</span><Instagram size={18} /></a>
               <a className="instagram-showcase__photo" href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Ver o Instagram oficial da Prainha da Vila — ambiente da casa"><img src={assets.room} alt="Ambiente interno oficial da Prainha da Vila" /><span>Nosso ambiente</span><Instagram size={18} /></a>
               <a className="instagram-showcase__photo" href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Ver o Instagram oficial da Prainha da Vila — espaço para encontros"><img src={assets.structureThree} alt="Espaço da Prainha da Vila preparado para receber o público" /><span>Espaço de encontros</span><Instagram size={18} /></a>
+            </div>
+            <div className="instagram-showcase__post">
+              <div className="instagram-showcase__post-copy"><p className="section-kicker"><Instagram size={15} /> PUBLICAÇÃO OFICIAL</p><h3>Um post da Prainha</h3></div>
+              <div className="instagram-showcase__embed"><iframe title="Reel publicado no Instagram oficial da Prainha da Vila" src={`${PRAINHA_INSTAGRAM_POST}embed/`} loading="lazy" allowFullScreen /></div>
+              <a className="text-action" href={PRAINHA_INSTAGRAM_POST} target="_blank" rel="noreferrer">Abrir publicação no Instagram <ArrowUpRight size={15} /></a>
             </div>
           </div>
         </section>

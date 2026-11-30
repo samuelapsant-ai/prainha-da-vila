@@ -29,3 +29,7 @@
 .samba-media{min-height:0;width:min(100%,340px);padding:8px;display:block;justify-self:end}.samba-media iframe{display:block;width:100%;height:390px;border:0;background:white}@media(max-width:900px){.samba-media{justify-self:center}}
 
 @media(max-width:900px){.instagram-showcase__photo{height:250px}}@media(max-width:640px){.instagram-showcase{padding:68px 0 74px}.instagram-showcase__header{align-items:flex-start;flex-direction:column;gap:18px}.instagram-showcase__header h2{font-size:clamp(37px,11vw,52px)}.instagram-showcase__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.instagram-showcase__photo{height:190px}.instagram-showcase__photo:last-child{grid-column:1/-1;height:210px}.instagram-showcase__follow{white-space:normal}}
+
+
+.instagram-showcase__post{display:grid;justify-items:center;gap:14px;margin-top:32px;padding-top:27px;border-top:1px solid var(--line)}.instagram-showcase__post-copy{text-align:center}.instagram-showcase__post-copy .section-kicker{justify-content:center;color:var(--tomato)}.instagram-showcase__post-copy h3{margin:9px 0 0;font-family:"Archivo Black",sans-serif;font-size:clamp(24px,3vw,34px);line-height:1;letter-spacing:-.06em;text-transform:uppercase}.instagram-showcase__embed{width:min(100%,340px);padding:8px;background:var(--paper);box-shadow:8px 8px 0 var(--yellow)}.instagram-showcase__embed iframe{display:block;width:100%;height:390px;border:0;background:white}
+@media(max-width:640px){.instagram-showcase__post{margin-top:25px;padding-top:22px}.instagram-showcase__embed{width:min(100%,340px)}}
