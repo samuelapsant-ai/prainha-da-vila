@@ -207,8 +207,8 @@ export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
-    jsxLocPlugin(),
-    vitePluginManusRuntime(),
+    { ...jsxLocPlugin(), apply: "serve" },
+    { ...vitePluginManusRuntime(), apply: "serve" },
     vitePluginManusDebugCollector(),
     vitePluginStorageProxy(),
   ],
