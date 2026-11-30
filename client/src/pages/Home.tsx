@@ -76,8 +76,8 @@ export default function Home() {
           <div className="hero-grid page-width">
             <div className="hero-copy">
               <p className="location-label"><span /> RUA DIAMANTINA, 331 · VILA MARIA</p>
-              <h1>O SAMBA<br /><em>TEM ENDEREÇO</em></h1>
-              <p className="hero-intro">Samba, pagode, aniversários e aquele lugar de sempre para juntar a turma na Vila Maria.</p>
+              <h1>PRAINHA<br /><em>DA VILA</em></h1>
+              <p className="hero-intro">O samba tem endereço. Samba, pagode, aniversários e aquele lugar de sempre para juntar a turma na Vila Maria.</p>
               <div className="hero-actions">
                 <a href="#reservas" className="button button--tomato">Fazer uma reserva <ArrowRight size={18} /></a>
                 <a href={SYMPLA} className="quiet-link" target="_blank" rel="noreferrer">Ver eventos no Sympla <ArrowUpRight size={16} /></a>
