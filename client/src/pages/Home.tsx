@@ -80,6 +80,7 @@ export default function Home() {
               <p className="hero-intro">O samba tem endereço. Samba, pagode, aniversários e aquele lugar de sempre para juntar a turma na Vila Maria.</p>
               <div className="hero-actions">
                 <a href="#reservas" className="button button--tomato">Fazer uma reserva <ArrowRight size={18} /></a>
+                <a href={INSTAGRAM} className="button button--black" target="_blank" rel="noreferrer"><Instagram size={17} /> Instagram oficial da Prainha</a>
                 <a href={SYMPLA} className="quiet-link" target="_blank" rel="noreferrer">Ver eventos no Sympla <ArrowUpRight size={16} /></a>
               </div>
             </div>
