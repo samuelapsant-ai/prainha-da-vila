@@ -118,7 +118,7 @@ export default function Home() {
             <div className="program-lines">
               <article><span>01</span><div><b>Sábados</b><p>Feijoada.</p></div></article>
               <article><span>02</span><div><b>Domingos</b><p>Macarronada.</p></div></article>
-              <article><span>03</span><div><b>Área Kids</b><p>Disponível nos dias de funcionamento.</p></div></article>
+              <article><span>03</span><div><b>Área Kids</b><p>Disponível aos sábados, domingos e feriados.</p></div></article>
             </div>
           </div>
         </section>
