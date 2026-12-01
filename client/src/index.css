@@ -26,7 +26,7 @@
 @media(max-width:900px){.ticket-layout,.samba-layout{grid-template-columns:1fr;gap:28px}}
 @media(max-width:640px){.tickets-section,.samba-section{padding:70px 0}.ticket-layout .button{width:max-content;max-width:100%}.samba-card{min-height:180px;padding:23px}.gallery-placeholder p{font-size:23px}}
 
-.samba-media{min-height:0;width:min(100%,340px);padding:8px;display:block;justify-self:end}.samba-media iframe{display:block;width:100%;height:390px;border:0;background:white}@media(max-width:900px){.samba-media{justify-self:center}}
+.samba-media{min-height:0;width:min(100%,340px);padding:8px;display:block;justify-self:end}.samba-media iframe{display:block;width:100%;height:390px;border:0;background:white}.samba-media img{display:block;width:100%;height:auto}@media(max-width:900px){.samba-media{justify-self:center}}
 
 @media(max-width:900px){.instagram-showcase__photo{height:250px}}@media(max-width:640px){.instagram-showcase{padding:68px 0 74px}.instagram-showcase__header{align-items:flex-start;flex-direction:column;gap:18px}.instagram-showcase__header h2{font-size:clamp(37px,11vw,52px)}.instagram-showcase__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.instagram-showcase__photo{height:190px}.instagram-showcase__photo:last-child{grid-column:1/-1;height:210px}.instagram-showcase__follow{white-space:normal}}
 
