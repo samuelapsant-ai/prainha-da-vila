@@ -88,7 +88,7 @@ export default function Home() {
             <div className="hero-copy">
               <p className="location-label"><span /> RUA DIAMANTINA, 331 · VILA MARIA</p>
               <h1>PRAINHA<br /><em>DA VILA</em></h1>
-              <p className="hero-intro">Samba tem endereço!</p>
+              <p className="hero-intro">O samba tem endereço!</p>
               <div className="hero-actions">
                 <a href="#reservas" className="button button--tomato">Fazer uma reserva <ArrowRight size={18} /></a>
                 <a href={SYMPLA} className="quiet-link" target="_blank" rel="noreferrer">Ver eventos no Sympla <ArrowUpRight size={16} /></a>
@@ -182,7 +182,7 @@ export default function Home() {
         <section className="gallery-section" id="estrutura" aria-label="Prainha em imagens">
           <div className="gallery-layout page-width">
             <div className="gallery-event"><img src={assets.structureOne} srcSet={assets.structureOneSrcSet} sizes="(max-width: 640px) 100vw, 36vw" loading="lazy" decoding="async" alt="Salão do Prainha da Vila Bar com mesas e espaço para apresentações" /><span>ESTRUTURA</span></div>
-            <div className="gallery-event gallery-third"><img src={assets.structureThree} srcSet={assets.structureThreeSrcSet} sizes="(max-width: 640px) 100vw, 28vw" loading="lazy" decoding="async" alt="Área interna do Prainha da Vila Bar com mesas e espaço de circulação" /><span>ESTRUTURA</span></div>
+            <div className="gallery-event gallery-third"><img src={assets.structureThree} srcSet={assets.structureThreeSrcSet} sizes="(max-width: 640px) 100vw, 28vw" loading="lazy" decoding="async" alt="Área interna do Prainha da Vila Bar com mesas e espaço de circulação" /></div>
             <div className="gallery-room"><img src={assets.structureTwo} srcSet={assets.structureTwoSrcSet} sizes="(max-width: 640px) 100vw, 36vw" loading="lazy" decoding="async" alt="Salão do Prainha da Vila Bar com mesas organizadas" /><span>VILA MARIA</span></div>
           </div>
           <p className="gallery-disclaimer page-width">As imagens são oficiais.</p>
