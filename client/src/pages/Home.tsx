@@ -102,7 +102,6 @@ export default function Home() {
             <div className="hero-photo">
               <img src={assets.hero} srcSet={assets.heroSrcSet} sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 900px) calc(100vw - 64px), 560px" fetchPriority="high" decoding="async" alt="Salão do Prainha da Vila Bar, fotografado no espaço da casa" />
               <div className="photo-caption"><b>Vila Maria, SP</b><span>Bar · eventos · encontros</span></div>
-              <span className="photo-stamp">PV<br />331</span>
             </div>
           </div>
           <div className="hero-strip">
